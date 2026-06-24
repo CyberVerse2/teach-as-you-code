@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teach As You Work"
+  short_description: "Explain useful judgment while working"
+  default_prompt: "Use $teach-as-you-code to teach me the useful judgment while you work."
