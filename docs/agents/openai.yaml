@@ -1,4 +1,0 @@
-interface:
-  display_name: "Docs"
-  short_description: "Maintain durable learning docs"
-  default_prompt: "Use $docs to document durable system understanding while you work."
